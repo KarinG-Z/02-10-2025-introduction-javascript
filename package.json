@@ -8,7 +8,12 @@
     "exercise-02": "node 02-exercise.js",
     "exercise-03": "node 03-exercise.js",
     "exercise-04": "node 04.exercise.js",
-    "exercise-05": "node 05-exercise.js"
+    "exercise-05": "node 05-exercise.js",
+    "exercise-06": "node 06-exercise.js",
+    "exercise-07": "node 07-exercise.js",
+    "exercise-08": "node 08-exercise.js",
+    "exercise-09": "node 09-exercise.js",
+    "exercise-10": "node 10-exercise.js"
   },
   "repository": {
     "type": "git",
