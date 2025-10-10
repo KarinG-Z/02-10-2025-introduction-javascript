@@ -13,7 +13,12 @@
     "exercise-07": "node 07-exercise.js",
     "exercise-08": "node 08-exercise.js",
     "exercise-09": "node 09-exercise.js",
-    "exercise-10": "node 10-exercise.js"
+    "exercise-10": "node 10-exercise.js",
+    "exercise-11": "node 11-exercise.js",
+    "exercise-12": "node 12-exercise.js",
+    "exercise-13": "node 13-exercise.js",
+    "exercise-14": "node 14-exercise.js",
+    "exercise-15": "node 15-exercise.js"
   },
   "repository": {
     "type": "git",
