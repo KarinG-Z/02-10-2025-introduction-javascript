@@ -18,7 +18,17 @@
     "exercise-12": "node 12-exercise.js",
     "exercise-13": "node 13-exercise.js",
     "exercise-14": "node 14-exercise.js",
-    "exercise-15": "node 15-exercise.js"
+    "exercise-15": "node 15-exercise.js",
+    "exercise-16": "node 16-exercise.js",
+    "exercise-17": "node 17-exercise.js",
+    "exercise-18": "node 18-exercise.js",
+    "exercise-19": "node 19-exercise.js",
+    "exercise-20": "node 20-exercise.js",
+    "exercise-21": "node 21-exercise.js",
+    "exercise-22": "node 22-exercise.js",
+    "exercise-23": "node 23-exercise.js",
+    "exercise-24": "node 24-exercise.js",
+    "exercise-25": "node 25-exercise.js"
   },
   "repository": {
     "type": "git",
